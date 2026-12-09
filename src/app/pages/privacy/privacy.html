@@ -25,7 +25,7 @@
   <div class="wrap">
     <span class="eyebrow"><span class="dot"></span>Documento legal</span>
     <h1>Política de Privacidad</h1>
-    <p class="upd">Última actualización: Junio de 2026</p>
+    <p class="upd">Última actualización: Diciembre de 2026</p>
   </div>
 </header>
 
@@ -51,8 +51,10 @@
     <p>
       De conformidad con lo dispuesto en la
       <strong>Ley N° 19.628 sobre Protección de la Vida Privada de la República de Chile</strong>,
-      se garantiza el derecho de los usuarios a la información, modificación, cancelación y bloqueo
-      de sus datos personales.
+      modificada por la <strong>Ley N° 21.719</strong>, tienes derecho a acceder a tus datos
+      personales, rectificarlos, suprimirlos, oponerte a su tratamiento, solicitar su portabilidad y
+      pedir su bloqueo. Para ejercer estos derechos, escríbenos a
+      <a href="mailto:soporte@{{ env.domain }}">soporte&#64;{{ env.domain }}</a>.
     </p>
 
     <h2><span class="ix">01</span>Recopilación y Uso de la Información</h2>
@@ -92,6 +94,10 @@
         <strong>Resend:</strong> Utilizado para el envío de correos electrónicos transaccionales
         (como recuperación de contraseñas o invitaciones).
       </li>
+      <li>
+        <strong>PostHog (Estados Unidos):</strong> Utilizado para recibir los datos técnicos de uso
+        descritos en la sección 02. Puedes desactivar este envío desde la Aplicación.
+      </li>
     </ul>
     <p>
       <em
@@ -100,14 +106,40 @@
       >
     </p>
 
-    <h2><span class="ix">02</span>Datos de Registro (Log Data)</h2>
+    <h2><span class="ix">02</span>Datos Técnicos de Uso</h2>
     <p>
-      Queremos informarte que cada vez que utilizas el Servicio, en caso de un error en la
-      aplicación, se recopilan datos e información (a través de productos de terceros) en tu
-      teléfono, conocidos como Datos de Registro (Log Data). Estos Datos de Registro pueden incluir
-      información como la dirección del Protocolo de Internet ("IP") de tu dispositivo, el nombre
-      del dispositivo, la versión del sistema operativo, la configuración de la aplicación al
-      utilizar el Servicio, la hora y fecha de uso, y otras estadísticas.
+      Para detectar errores y mejorar la Aplicación, {{ env.appName }} registra datos técnicos de
+      uso. Este registro está <strong>activado por defecto</strong> y puedes desactivarlo en
+      cualquier momento desde <em>Ajustes &gt; Perfil &gt; Privacidad &gt; Compartir datos de
+      uso</em>.
+    </p>
+    <p><strong>Qué se envía:</strong></p>
+    <ul>
+      <li>Qué pantallas usas y qué acciones inicias o completas.</li>
+      <li>En qué paso falló una operación y el tipo de error técnico.</li>
+      <li>La versión de la Aplicación, el sistema operativo y el tipo de equipo.</li>
+      <li>
+        Un <strong>código de soporte aleatorio</strong>, que no está vinculado a tu nombre ni a tu
+        correo. Puedes verlo en la misma pantalla de Privacidad y compartirlo con nosotros si
+        necesitas ayuda.
+      </li>
+    </ul>
+    <p>
+      <strong>Qué nunca se envía:</strong> montos, nombres, descripciones de gastos, correos
+      electrónicos, fotos ni tu ubicación. Tampoco se usa tu dirección IP para calcular tu
+      ubicación ni se crea un perfil personal.
+    </p>
+    <p>
+      <strong>Base legal:</strong> tratamos estos datos en virtud de nuestro interés legítimo en
+      mantener la Aplicación funcionando y mejorarla, limitado a datos técnicos y sin afectar tus
+      derechos. Puedes oponerte desactivando la opción indicada. Al desactivarla se borran los
+      datos pendientes de envío en tu dispositivo y se elimina el código de soporte. Al cerrar
+      sesión o cambiar de cuenta se genera un código nuevo.
+    </p>
+    <p>
+      <strong>Transferencia internacional:</strong> estos datos se almacenan en servidores de
+      PostHog en los Estados Unidos, bajo el acuerdo de procesamiento de datos que PostHog ofrece a
+      sus clientes.
     </p>
 
     <h2><span class="ix">03</span>Seguridad de los Datos</h2>
@@ -163,7 +195,7 @@
         <h3>La eliminación es irreversible</h3>
         <p>
           Ten en cuenta que la eliminación de la cuenta es un proceso irreversible y perderás acceso
-          a todo tu historial de gastos. <a href="#">Ir a Solicitar Eliminación de Cuenta →</a>
+          a todo tu historial de gastos. <a routerLink="/delete-account">Ir a Solicitar Eliminación de Cuenta →</a>
         </p>
       </div>
     </div>
