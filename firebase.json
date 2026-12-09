@@ -2,6 +2,12 @@
   "hosting": {
     "public": "dist/hofi-landing/browser",
     "ignore": ["firebase.json", "**/node_modules/**"],
+    "headers": [
+      {
+        "source": "/config/**",
+        "headers": [{ "key": "Cache-Control", "value": "max-age=300" }]
+      }
+    ],
     "rewrites": [
       {
         "source": "**",
